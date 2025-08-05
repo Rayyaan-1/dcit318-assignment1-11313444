@@ -1,0 +1,23 @@
+# DCIT 318 Assignment 1 - 11313444
+
+This repository contains three C# console applications for DCIT 318 Assignment 1.
+
+## Contents
+
+### 1. Grade Calculator
+- Prompts the user to enter a score (0–100)
+- Displays the grade (A, B, C, D, or F)
+
+### 2. Ticket Price Calculator
+- Prompts for the user's age
+- Calculates the ticket price based on the age group
+
+### 3. Triangle Type Identifier
+- Prompts for the three sides of a triangle
+- Identifies whether it is Equilateral, Isosceles, or Scalene
+
+## How to Run
+- Open a terminal in each subfolder (`GradeCalculator`, `TicketPriceCalculator`, `TriangleTypeIdentifier`)
+- Use: `dotnet run`
+
+
